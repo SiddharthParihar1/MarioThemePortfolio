@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Press+Start+2P&display=swap');
+
+:root {
+  --arcade-bg: #121214;
+  --font-retro: 'Press Start 2P', monospace, sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--arcade-bg);
+  font-family: var(--font-retro);
+  overflow-x: hidden;
+  color: #fff;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: none;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+
+/* Custom gorgeous retro scrollbars for professional grids */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+  border-left: 3px solid #333;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e52521;
+  border: 3px solid #000;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.4);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fcb42c;
+}
